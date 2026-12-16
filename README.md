@@ -1,4 +1,4 @@
-> Unoficcial MCP server for searching and downloading torrents via TorrentClaw and qBittorrent.
+> Unofficial MCP server for searching and downloading torrents via TorrentClaw and qBittorrent.
 
 ![Version](https://img.shields.io/badge/version-11.7.8-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
