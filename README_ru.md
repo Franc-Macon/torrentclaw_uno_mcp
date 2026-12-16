@@ -1,7 +1,7 @@
 
 # TorrentClaw MCP
 
-> MCP-сервер для поиска и скачивания торрентов через TorrentClaw и qBittorrent.
+> Неофициальный MCP-сервер для поиска и скачивания торрентов через TorrentClaw и qBittorrent.
 
 ![Version](https://img.shields.io/badge/version-11.7.8-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
